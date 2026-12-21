@@ -1,0 +1,3 @@
+"A moving Terrarian will not come to a stop unless acted by a force."
+Prevents the game from slowing you down midair unless you are braked by actual obstacles or steer yourself to.
+More detail in the Steam workshop description.
