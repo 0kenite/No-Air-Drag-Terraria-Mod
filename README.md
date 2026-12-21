@@ -1,5 +1,6 @@
 # No Air Drag
 [Description copypasted from the Steam workshop page, because why would I?]
+No Air Drag on Steam workshop (TModLoader): https://steamcommunity.com/sharedfiles/filedetails/?id=3859585000
 
 By default, no matter how fast you are going, Terraria is going to constantly reset your character's speed to their maximum running speed, closing the door for prolonged bunny-hop, hook boosting and other badass transportation methods.
 
