@@ -14,3 +14,6 @@ As I found out, the game will count a dash from an accessory as ongoing as long 
 This mod doesn't add any items, new UI or sound effects, you'll have to turn on Thé à la Menthe by yourself.
 
 (I hope this isn't taken as a mod that disrespects the vanilla movement or implies it's boring, I just thought that this kind of change would be extremely funny AND fun to play with. It hasn't been tested too much because I am one person, but if you spot anything weird - feel free to report it.)
+
+The actual code of the mod is in Common/Players/MomentumPlayer.cs.
+
