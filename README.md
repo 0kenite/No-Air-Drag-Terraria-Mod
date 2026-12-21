@@ -5,7 +5,7 @@ No Air Drag on Steam workshop (TModLoader): https://steamcommunity.com/sharedfil
 
 By default, no matter how fast you are going, Terraria is going to constantly reset your character's speed to their maximum running speed, closing the door for prolonged bunny-hop, hook boosting and other badass transportation methods.
 
-Now it doesn't. "A moving Terrarian will not come to a stop unless acted upon by a force."
+Now it doesn't. **"A moving Terrarian will not come to a stop unless acted upon by a force."**
 
 This is a lightweight, 94-line long mod that prevents the game from slowing you down midair for no good reason, pretty much integrating Newton's First Law into the physics and allowing for INCREDIBLY CRACKED movement, closer to that of games on Source or Quake engine.
 
@@ -17,5 +17,4 @@ This mod doesn't add any items, new UI or sound effects, you'll have to turn on 
 
 (I hope this isn't taken as a mod that disrespects the vanilla movement or implies it's boring, I just thought that this kind of change would be extremely funny AND fun to play with. It hasn't been tested too much because I am one person, but if you spot anything weird - feel free to report it.)
 
-The actual code of the mod is in Common/Players/MomentumPlayer.cs.
-
+**The actual code of the mod is in Common/Players/MomentumPlayer.cs.**
